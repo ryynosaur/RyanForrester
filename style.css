@@ -1,0 +1,59 @@
+:root {
+  color-scheme: dark;
+  --bg: #14211d;
+  --text: #f3ead7;
+  --muted: #b5c2b4;
+  --accent: #f0a04b;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0 auto;
+  max-width: 860px;
+  padding: 56px 20px 80px;
+  background: var(--bg);
+  color: var(--text);
+  font: 1.125rem/1.55 "Trebuchet MS", ui-rounded, system-ui, sans-serif;
+}
+
+a { color: inherit; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+img { display: block; width: 100%; height: auto; }
+
+h1 { margin: 0; font-size: clamp(2.2rem, 8vw, 3.5rem); line-height: 1.1; }
+header p { margin: 10px 0 18px; color: var(--muted); }
+
+nav { display: flex; flex-wrap: wrap; gap: 4px 24px; }
+nav a { padding: 6px 0; text-underline-offset: 5px; text-decoration-color: var(--accent); text-decoration-thickness: 2px; }
+nav a:hover { color: var(--accent); }
+
+article { margin-top: 72px; }
+
+/* The key art overlaps the bottom edge of the screenshot. */
+h2 {
+  position: relative;
+  width: 46%;
+  margin: -13% 0 0 24px;
+  border: 5px solid var(--bg);
+}
+
+.info { padding: 14px 24px 0 29px; }
+.info p { margin: 0; max-width: 62ch; }
+
+.info .buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+.buttons a {
+  padding: 9px 18px;
+  border: 2px solid var(--accent);
+  text-decoration: none;
+  font-weight: bold;
+}
+.buttons a:first-child { background: var(--accent); color: var(--bg); }
+.buttons a:hover { background: var(--text); border-color: var(--text); color: var(--bg); }
+
+@media (max-width: 560px) {
+  body { padding-top: 36px; }
+  article { margin-top: 56px; }
+  h2 { width: 62%; margin-left: 12px; }
+  .info { padding: 12px 0 0; }
+}
